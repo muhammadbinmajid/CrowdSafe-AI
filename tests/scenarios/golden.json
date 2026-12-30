@@ -1,0 +1,21 @@
+{
+  "config": {
+    "num_agents": 60,
+    "speed": 1.0,
+    "cell_capacity": 3,
+    "max_ticks": 600,
+    "seed": 42,
+    "routing": "nearest",
+    "reroute": true
+  },
+  "status": "complete",
+  "ticks": 68,
+  "clearing_ticks": 68,
+  "evacuated": 60,
+  "stranded": 0,
+  "exit_usage": {
+    "1": 1,
+    "2": 59
+  },
+  "trace_sha256": "457a02a36bcae10335357f7cd06a68fcd0d20bcc43e4052affbf365f1061eff6"
+}

@@ -1,0 +1,15 @@
+# Nightclub
+####################
+#..................#
+#.SSSSSSSS.........#
+#.SSSSSSSS.........#
+#.SSSSSSSS.........#
+#.SSSSSSSS...BBBBBB#
+#............BBBBBB#
+#............BBBBBB#
+#.SSSSSSSS...BBBBBB#
+#.SSSSSSSS.........#
+#.SSSSSSSS...BBBBBB#
+#............BBBBBB#
+#..................E
+#####EE#############
