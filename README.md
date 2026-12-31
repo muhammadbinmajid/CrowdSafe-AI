@@ -1,4 +1,4 @@
-# CrowdSafe AI
+# CrowdFlow
 
 A web tool for testing whether a venue empties safely. Draw a floor plan on a
 1 m grid, run a crowd of 20–300 people through it, and get back a density
