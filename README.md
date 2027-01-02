@@ -1,5 +1,7 @@
 # CrowdFlow
 
+> **About this repository:** This is a recently uploaded version of a project I developed earlier. Most of it was built in September 2026. The commit history here may not show every stage of the work.
+
 A web tool for testing whether a venue empties safely. Draw a floor plan on a
 1 m grid, run a crowd of 20–300 people through it, and get back a density
 heatmap, clearing time, exit usage, a safety score and specific suggestions for
